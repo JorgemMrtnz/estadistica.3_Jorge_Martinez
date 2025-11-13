@@ -52,8 +52,5 @@ SCE = np.sum((Y_pred - Y_mean) ** 2)
 SCR = np.sum((Y - Y_pred) ** 2)
 R2 = SCE / SCT
 
-print(f"Suma de los Cuadrados Totales (SCT): {SCT:.4f}")
-print(f"Suma de los Cuadrados Explicada (SCE): {SCE:.4f}")
-print(f"Suma de los Cuadrados de los Residuos (SCR): {SCR:.4f}")
-print(f"Coeficiente de determinación (R^2): {R2:.4f}")
+print(f"Coeficiente de determinación (R^2): {R2}")
 
